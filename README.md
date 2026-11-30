@@ -1,41 +1,127 @@
-# TecMAPS 🗺️
+🏫 TecMaps
 
-## Descripción del proyecto
+Sistema de navegación dentro del campus
 
-**TecMAPS** es un programa desarrollado en Python que permite a los estudiantes y visitantes consultar los edificios disponibles dentro del campus y obtener instrucciones para desplazarse de un edificio a otro.
+TecMaps es una aplicación desarrollada en Python que permite a los estudiantes encontrar rutas entre los diferentes edificios del campus del Tecnológico de Monterrey mediante una interfaz de consola.
 
-El proyecto busca facilitar la orientación dentro del campus mediante un sistema sencillo de búsqueda de rutas.
+El proyecto busca facilitar la orientación dentro del campus, ofreciendo herramientas para consultar edificios, planificar recorridos y guardar rutas frecuentes.
 
-## Funcionalidades
+✨ Funcionalidades
 
-- **Buscar una ruta:** permite seleccionar un edificio de partida y uno de destino para obtener las instrucciones de recorrido.
-- **Ver edificios:** muestra la lista de edificios disponibles.
-- **Validación de entradas:** comprueba que los edificios ingresados existan y que la opción seleccionada en el menú sea válida.
-- **Instrucciones paso a paso:** muestra las indicaciones de la ruta una por una, permitiendo avanzar con la tecla Enter.
+Funcionalidad
 
+Descripción
 
-## Organización del programa
+🧭 Buscar rutas
 
-El programa está dividido en las siguientes funciones:
+Obtén instrucciones para llegar de un edificio a otro.
 
-| Función | Descripción |
-|---|---|
-| `mostrar_edificios()` | Muestra los edificios disponibles. |
-| `buscar_edificio()` | Busca y valida el nombre de un edificio. |
-| `buscar_ruta()` | Calcula la secuencia de conexiones entre el edificio inicial y el destino. |
-| `mostrar_ruta()` | Presenta las instrucciones de recorrido paso a paso. |
-| `main()` | Contiene la base de datos y controla el menú principal. |
+📍 Paradas intermedias
 
-## ¿Cómo utilizarlo?
+Agrega edificios al recorrido antes de llegar al destino.
 
-1. Ejecutar el archivo principal de Python.
-2. Seleccionar una opción del menú:
-   - `1`: Buscar una ruta.
-   - `2`: Ver edificios disponibles.
-   - `3`: Salir del programa.
-3. Si se selecciona la opción de búsqueda, ingresar el edificio de partida y el edificio de destino.
-4. Presionar Enter para avanzar entre las instrucciones de la ruta.
+🔎 Búsqueda por alias
 
-**NOTA IMPORTANTE:**
+Encuentra edificios utilizando nombres alternativos.
 
-La base de datos contiene con edificios falsos, el campus aún no esta mapeado
+⭐ Favoritos
+
+Guarda, consulta y elimina tus edificios favoritos.
+
+📖 Historial
+
+Consulta y repite rutas realizadas anteriormente.
+
+👤 Usuarios
+
+Mantén favoritos e historial independientes para cada usuario.
+
+🗂️ Estructura del proyecto
+
+TecMaps/
+│
+├── main.py
+├── rutas.py
+├── README.md
+│
+├── database/
+│   ├── edificios.txt
+│   ├── conexiones.txt
+│   └── alias.txt
+│
+└── usuarios/
+    └── [usuario]/
+        ├── favoritos.txt
+        └── historial.txt
+
+📁 Archivos principales
+
+main.py: contiene el menú principal, la interacción con el usuario y la administración de favoritos e historial.
+
+rutas.py: contiene las funciones encargadas de calcular rutas y construir recorridos con paradas intermedias.
+
+edificios.txt: almacena los edificios disponibles.
+
+conexiones.txt: contiene las conexiones e instrucciones de recorrido.
+
+alias.txt: almacena los nombres alternativos de los edificios.
+
+usuarios/: almacena los datos individuales de cada usuario.
+
+⚙️ Tecnologías utilizadas
+
+El proyecto utiliza Python y conceptos fundamentales de programación:
+
+Funciones y modularización.
+
+Condicionales y estructuras de selección.
+
+Ciclos for y while.
+
+Listas y listas de listas.
+
+Manipulación de cadenas.
+
+Comprensiones de listas y enumerate().
+
+Lectura y escritura de archivos.
+
+Manejo de directorios mediante os.
+
+Biblioteca propia para la gestión de rutas.
+
+🚀 Instalación y ejecución
+
+Requisitos:
+
+Python 3.10 o superior.
+
+Visual Studio Code o cualquier editor compatible con Python.
+
+Pasos:
+
+Clona el repositorio:
+
+git clone https://github.com/Marce-58/TecMaps.git
+
+Accede a la carpeta:
+
+cd TecMaps
+
+Ejecuta el programa:
+
+python main.py
+
+Ingresa tu matrícula y comienza a utilizar TecMaps.
+
+No es necesario instalar bibliotecas externas.
+
+💾 Almacenamiento de datos
+
+TecMaps utiliza archivos de texto para conservar la información.
+
+Los archivos de database/ contienen la información general del campus.
+
+Cada usuario cuenta con su propia carpeta dentro de usuarios/.
+
+Los favoritos y el historial se conservan entre ejecuciones.
