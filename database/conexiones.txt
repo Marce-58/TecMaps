@@ -1,0 +1,9 @@
+Edificio I|Edificio II|Camina hacia el edificio II|Camina hacia el edificio I
+Edificio II|Edificio III|Camina hacia el edificio III|Camina hacia el edificio II
+Edificio III|Edificio IV|Camina hacia el edificio IV|Camina hacia el edificio III
+Edificio IV|Edificio V|Camina hacia el edificio V|Camina hacia el edificio IV
+Edificio V|Edificio VI|Camina hacia el edificio VI|Camina hacia el edificio V
+Edificio VI|Edificio VII|Camina hacia el edificio VII|Camina hacia el edificio VI
+Edificio VII|Edificio VIII|Camina hacia el edificio VIII|Camina hacia el edificio VII
+Edificio VIII|Edificio IX|Camina hacia el edificio IX|Camina hacia el edificio VIII
+Edificio IX|Edificio X|Camina hacia el edificio X|Camina hacia el edificio IX
